@@ -1,0 +1,58 @@
+# ── Android SDK / IDE installations (not project files) ────
+android/Android Studio/
+android/emulator/
+android/platform-tools/
+android/platforms/
+android/build-tools/
+android/sources/
+android/extras/
+android/licenses/
+android/.knownPackages
+android/.temp/
+
+# ── Gradle / Android build artifacts ───────────────────────
+build/
+**/build/
+.gradle/
+.cxx/
+.externalNativeBuild/
+
+# ── IDE ─────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+
+# ── Local config (may contain paths/secrets) ───────────────
+local.properties
+**/local.properties
+.env
+**/.env
+!**/.env.example
+
+# ── Binary artifacts ───────────────────────────────────────
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ── OS ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Go build output (ygg-proxy) ────────────────────────────
+ygg-proxy/ygg-proxy
+ygg-proxy/*.exe
+
+# ── Python (server) ────────────────────────────────────────
+server/__pycache__/
+server/**/__pycache__/
+server/*.pyc
+server/venv/
+server/.venv/
+server/**/*.db
+server/**/*.sqlite
+server/data/
+
+# ── Claude / tooling ───────────────────────────────────────
+.claude/

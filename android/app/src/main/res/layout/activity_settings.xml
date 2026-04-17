@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1A1A2E">
+
+    <!-- Code Input Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Provision Code"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etCode"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="@string/code_hint"
+            android:inputType="number"
+            android:maxLength="8"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:background="#0F3460"
+            android:padding="12dp"
+            android:fontFamily="monospace"
+            android:textSize="18sp"
+            android:layout_marginEnd="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGetConfig"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/get_config" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvProvisionStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#53DF83"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Excluded Apps Section -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/exclusion_list_title"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvApps"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#16213E"
+        android:padding="4dp" />
+
+    <!-- Crash Report Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCrashReport"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="@string/send_crash_report"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

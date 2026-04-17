@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#1A1A2E">
+
+    <!-- Header: State + Tunnel -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:background="#16213E"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/tvState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="IDLE"
+            android:textColor="#E94560"
+            android:textSize="18sp"
+            android:fontFamily="monospace"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTunnel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tunnel: none"
+            android:textColor="#AAAAAA"
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:layout_marginTop="4dp" />
+    </LinearLayout>
+
+    <!-- Connect / Disconnect Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConnect"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/connect"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Switch Transport Button (visible only when connected) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSwitch"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="Yggdrasil"
+        android:visibility="gone"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Active Procedure Timers -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Procedure Timers"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvTimers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#53DF83"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:background="#0F3460"
+        android:padding="8dp"
+        android:minHeight="40dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Procedure Console -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Procedure Console"
+        android:textColor="#FFFFFF"
+        android:textSize="12sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="4dp" />
+
+    <ScrollView
+        android:id="@+id/scrollConsole"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#0F3460"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/tvConsole"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#53DF83"
+            android:textSize="10sp"
+            android:fontFamily="monospace" />
+    </ScrollView>
+
+    <!-- Settings Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSettings"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="@string/settings"
+        android:textSize="14sp"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

@@ -1,0 +1,15 @@
+[Unit]
+Description=VPN Provision Server
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/provision
+ExecStart=/opt/provision/venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8080
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
