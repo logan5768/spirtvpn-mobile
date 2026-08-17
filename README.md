@@ -106,12 +106,3 @@ Watchdog каждые 5 секунд проверяет живость проц�
 - Hysteria2 и Yggdrasil уже настроены на сервере
 - Provisioning-сервер: `http://176.96.136.253:8080` (настраивается через `buildConfigField PROVISION_URL` в `build.gradle.kts`)
 
-## Локальные секреты
-
-Файлы, которые **НЕ** должны попадать в git (уже в `.gitignore`):
-- `server/.env` — `ADMIN_TOKEN`, URL базы, прочие ключи
-- `server/data/provision.db` — пользовательские коды
-- `android/local.properties` — путь к SDK
-- `android/app/local.properties`
-
-Для настройки локального окружения скопируй `server/.env.example` → `server/.env` и заполни свои значения.
